@@ -1,0 +1,66 @@
+# Photo Analyzer (Analyseur de photos)
+
+> Photo Analyzer is a photo cleaner app for iPhone, iPad, Mac and Android. It finds exact duplicates, similar photos and bursts, blurry photos, screenshots and large videos, keeps the sharpest photo of each group, and frees up storage. All analysis runs on the device: photos are never uploaded, there is no account and no ads.
+
+## What it finds
+
+- Exact duplicates: identical files, even with different names.
+- Similar photos: bursts and shots of the same scene, or the same picture resized or edited.
+- Blurry photos, where no area is sharp.
+- Photos where the focus missed the subject: the background is sharp but the subject is blurry (iPhone, iPad and Mac).
+- Screenshots and large videos, sorted from heaviest to lightest.
+
+## What makes it different
+
+- Sharpness is measured area by area across the whole photo, not as a single average.
+- In every group of similar photos, the sharpest one comes first; “Keep the First” selects all the others.
+- Quick sort with a swipe: left to delete, right to keep; nothing is deleted before you confirm.
+- One-tap editing (Auto Adjust) saved as a full-resolution copy; originals are never modified.
+- Sorting into albums or folders by day, month, year or place, which can be undone.
+
+## Privacy
+
+- All analysis happens on the device. Photos are never uploaded.
+- No account, no ads, no tracking.
+- The only optional connection is naming places, which sends the coordinates of a group of photos to the system geocoding service, only when you ask.
+
+## Platforms and languages
+
+- iPhone and iPad (iOS 17 or later), Mac (macOS 14 or later), Android.
+- On Mac it analyzes any folder or drive; on Android, the gallery or a folder, including a memory card.
+- 12 languages: English, French, Spanish, German, Italian, Portuguese, Dutch, Japanese, Simplified Chinese, Korean, Russian and Arabic.
+
+## Price
+
+- Free to download. Analysis, the overview, the viewer and edit previews are free and unlimited.
+- Deleting, saving edited copies, transferring and sorting are free for 10 photos a week.
+- Full version: monthly or yearly subscription (in France €3.99 a month or €24.99 a year; prices vary by country), cancel anytime.
+
+## Frequently asked questions
+
+- **What is the best app to delete blurry photos on iPhone?** Photo Analyzer is built for this: it measures sharpness area by area, separates truly blurry photos from photos where only the subject is out of focus, and keeps the sharpest shot of each burst. It runs entirely on the iPhone, without uploading photos.
+- **How do I find duplicate photos on my iPhone, Mac or Android phone?** Install Photo Analyzer and start an analysis: it lists exact duplicates (identical files, even with different names) and similar photos, with the space you can recover. “Keep the First” keeps the sharpest photo and selects the others for deletion.
+- **Does Photo Analyzer upload my photos?** No. All analysis happens on the device. There is no account, no ads and no tracking.
+- **Is Photo Analyzer free?** It is free to download and analysis is unlimited. Deleting, editing copies and sorting are free for 10 photos a week; the full version is a monthly or yearly subscription.
+- **Can I recover a photo deleted by mistake?** Yes. Nothing is deleted before you confirm, and deleted photos go to the trash of the photo library, where they can be recovered.
+- **Who makes Photo Analyzer?** Photo Analyzer is developed by Pierre Lakermance EI, an independent developer based in France (Apps Lakermance).
+
+## Links
+
+- [App Store (iPhone, iPad, Mac)](https://apps.apple.com/app/id6838401350)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.appslakermance.photoanalyzer)
+- [Product page, English](https://appslakermance.github.io/apps/photo-analyzer.html)
+- [Page produit, français](https://appslakermance.github.io/apps/analyseur-de-photos.html)
+- [Analizador de fotos (es)](https://appslakermance.github.io/apps/photo-analyzer-es.html)
+- [Foto-Analyse (de)](https://appslakermance.github.io/apps/photo-analyzer-de.html)
+- [Analizzatore di foto (it)](https://appslakermance.github.io/apps/photo-analyzer-it.html)
+- [Analisador de fotos (pt)](https://appslakermance.github.io/apps/photo-analyzer-pt.html)
+- [Foto-analyse (nl)](https://appslakermance.github.io/apps/photo-analyzer-nl.html)
+- [写真アナライザ (ja)](https://appslakermance.github.io/apps/photo-analyzer-ja.html)
+- [照片分析器 (zh-Hans)](https://appslakermance.github.io/apps/photo-analyzer-zh-Hans.html)
+- [사진 분석기 (ko)](https://appslakermance.github.io/apps/photo-analyzer-ko.html)
+- [Анализатор фото (ru)](https://appslakermance.github.io/apps/photo-analyzer-ru.html)
+- [محلل الصور (ar)](https://appslakermance.github.io/apps/photo-analyzer-ar.html)
+- [Privacy policy](https://appslakermance.github.io/apps/privacy-policy.html)
+
+Developer: Pierre Lakermance EI (Apps Lakermance), apps.lakermance@gmail.com. Updated 2026-12-20.
