@@ -47,8 +47,9 @@
 
 ## Links
 
-- [App Store (iPhone, iPad, Mac)](https://apps.apple.com/app/id6838401350)
-- [Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.appslakermance.photoanalyzer)
+- [Download on the App Store (iPhone, iPad)](https://apps.apple.com/app/id6838401350)
+- [Download on the Mac App Store (Mac)](https://apps.apple.com/app/id6838401350?platform=mac)
+- [Get it on Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.appslakermance.photoanalyzer)
 - [Product page, English](https://appslakermance.github.io/apps/photo-analyzer.html)
 - [Page produit, français](https://appslakermance.github.io/apps/analyseur-de-photos.html)
 - [Analizador de fotos (es)](https://appslakermance.github.io/apps/photo-analyzer-es.html)
