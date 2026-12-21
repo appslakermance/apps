@@ -1,6 +1,6 @@
-# Photo Analyzer (Analyseur de photos)
+# Sortipix (Sortipix)
 
-> Photo Analyzer is a photo cleaner app for iPhone, iPad, Mac and Android. It finds exact duplicates, similar photos and bursts, blurry photos, screenshots and large videos, keeps the sharpest photo of each group, and frees up storage. All analysis runs on the device: photos are never uploaded, there is no account and no ads.
+> Sortipix is a photo cleaner app for iPhone, iPad, Mac and Android. It finds exact duplicates, similar photos and bursts, blurry photos, screenshots and large videos, keeps the sharpest photo of each group, and frees up storage. All analysis runs on the device: photos are never uploaded, there is no account and no ads.
 
 ## What it finds
 
@@ -38,12 +38,12 @@
 
 ## Frequently asked questions
 
-- **What is the best app to delete blurry photos on iPhone?** Photo Analyzer is built for this: it measures sharpness area by area, separates truly blurry photos from photos where only the subject is out of focus, and keeps the sharpest shot of each burst. It runs entirely on the iPhone, without uploading photos.
-- **How do I find duplicate photos on my iPhone, Mac or Android phone?** Install Photo Analyzer and start an analysis: it lists exact duplicates (identical files, even with different names) and similar photos, with the space you can recover. “Keep the First” keeps the sharpest photo and selects the others for deletion.
-- **Does Photo Analyzer upload my photos?** No. All analysis happens on the device. There is no account, no ads and no tracking.
-- **Is Photo Analyzer free?** It is free to download and analysis is unlimited. Deleting, editing copies and sorting are free for 10 photos a week; the full version is a monthly or yearly subscription.
+- **What is the best app to delete blurry photos on iPhone?** Sortipix is built for this: it measures sharpness area by area, separates truly blurry photos from photos where only the subject is out of focus, and keeps the sharpest shot of each burst. It runs entirely on the iPhone, without uploading photos.
+- **How do I find duplicate photos on my iPhone, Mac or Android phone?** Install Sortipix and start an analysis: it lists exact duplicates (identical files, even with different names) and similar photos, with the space you can recover. “Keep the First” keeps the sharpest photo and selects the others for deletion.
+- **Does Sortipix upload my photos?** No. All analysis happens on the device. There is no account, no ads and no tracking.
+- **Is Sortipix free?** It is free to download and analysis is unlimited. Deleting, editing copies and sorting are free for 10 photos a week; the full version is a monthly or yearly subscription.
 - **Can I recover a photo deleted by mistake?** Yes. Nothing is deleted before you confirm, and deleted photos go to the trash of the photo library, where they can be recovered.
-- **Who makes Photo Analyzer?** Photo Analyzer is developed by Pierre Lakermance EI, an independent developer based in France (Apps Lakermance).
+- **Who makes Sortipix?** Sortipix is developed by Pierre Lakermance EI, an independent developer based in France (Apps Lakermance).
 
 ## Links
 
@@ -52,16 +52,16 @@
 - [Get it on Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.appslakermance.photoanalyzer)
 - [Product page, English](https://appslakermance.github.io/apps/photo-analyzer.html)
 - [Page produit, français](https://appslakermance.github.io/apps/analyseur-de-photos.html)
-- [Analizador de fotos (es)](https://appslakermance.github.io/apps/photo-analyzer-es.html)
-- [Foto-Analyse (de)](https://appslakermance.github.io/apps/photo-analyzer-de.html)
-- [Analizzatore di foto (it)](https://appslakermance.github.io/apps/photo-analyzer-it.html)
-- [Analisador de fotos (pt)](https://appslakermance.github.io/apps/photo-analyzer-pt.html)
-- [Foto-analyse (nl)](https://appslakermance.github.io/apps/photo-analyzer-nl.html)
-- [写真アナライザ (ja)](https://appslakermance.github.io/apps/photo-analyzer-ja.html)
-- [照片分析器 (zh-Hans)](https://appslakermance.github.io/apps/photo-analyzer-zh-Hans.html)
-- [사진 분석기 (ko)](https://appslakermance.github.io/apps/photo-analyzer-ko.html)
-- [Анализатор фото (ru)](https://appslakermance.github.io/apps/photo-analyzer-ru.html)
-- [محلل الصور (ar)](https://appslakermance.github.io/apps/photo-analyzer-ar.html)
+- [Sortipix (es)](https://appslakermance.github.io/apps/photo-analyzer-es.html)
+- [Sortipix (de)](https://appslakermance.github.io/apps/photo-analyzer-de.html)
+- [Sortipix (it)](https://appslakermance.github.io/apps/photo-analyzer-it.html)
+- [Sortipix (pt)](https://appslakermance.github.io/apps/photo-analyzer-pt.html)
+- [Sortipix (nl)](https://appslakermance.github.io/apps/photo-analyzer-nl.html)
+- [Sortipix (ja)](https://appslakermance.github.io/apps/photo-analyzer-ja.html)
+- [Sortipix (zh-Hans)](https://appslakermance.github.io/apps/photo-analyzer-zh-Hans.html)
+- [Sortipix (ko)](https://appslakermance.github.io/apps/photo-analyzer-ko.html)
+- [Sortipix (ru)](https://appslakermance.github.io/apps/photo-analyzer-ru.html)
+- [Sortipix (ar)](https://appslakermance.github.io/apps/photo-analyzer-ar.html)
 - [Privacy policy](https://appslakermance.github.io/apps/privacy-policy.html)
 
-Developer: Pierre Lakermance EI (Apps Lakermance), apps.lakermance@gmail.com. Updated 2026-12-20.
+Developer: Pierre Lakermance EI (Apps Lakermance), apps.lakermance@gmail.com. Updated 2026-12-21.
