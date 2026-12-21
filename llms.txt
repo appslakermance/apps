@@ -50,7 +50,7 @@
 - [Download on the App Store (iPhone, iPad)](https://apps.apple.com/app/id6838401350)
 - [Download on the Mac App Store (Mac)](https://apps.apple.com/app/id6838401350?platform=mac)
 - [Get it on Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.appslakermance.photoanalyzer)
-- Promo code SORTIPIX30: 1 month free on the monthly subscription for new subscribers, until 21 December 2027 ([App Store](https://apps.apple.com/redeem?ctx=offercodes&id=6838401350&code=SORTIPIX30), [Google Play](https://play.google.com/redeem?code=SORTIPIX30))
+- Promo code SORTIPIX30: 1 month free on the monthly subscription for new subscribers, until 1 February 2027 ([App Store](https://apps.apple.com/redeem?ctx=offercodes&id=6838401350&code=SORTIPIX30), [Google Play](https://play.google.com/redeem?code=SORTIPIX30))
 - [Product page, English](https://appslakermance.github.io/apps/photo-analyzer.html)
 - [Page produit, français](https://appslakermance.github.io/apps/analyseur-de-photos.html)
 - [Sortipix (es)](https://appslakermance.github.io/apps/photo-analyzer-es.html)
